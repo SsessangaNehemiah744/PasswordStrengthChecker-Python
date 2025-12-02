@@ -1,0 +1,22 @@
+# Password Strength Checker
+# Python 3.6+ required
+#
+# Core Dependencies: NONE REQUIRED
+# The application uses only Python standard library modules:
+# - re (regular expressions)
+# - sys (system utilities)
+# - json (JSON serialization)
+# - datetime (timestamp generation)
+# - typing (type hints)
+# - getpass (secure password input)
+# - secrets (cryptographic random generation)
+# - string (string manipulation)
+# - unittest (testing framework)
+#
+# Optional Development Dependencies:
+# Uncomment if you want enhanced development features:
+#
+# pylint>=2.12.0           # Code quality analysis
+# black>=22.0.0            # Code formatting
+# pytest>=7.0.0            # Alternative test runner
+# pytest-cov>=3.0.0        # Coverage reporting
